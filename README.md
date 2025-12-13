@@ -42,10 +42,11 @@ face_recognition_attendance_system/
 # Installation Guide
 ## Clone the Repository
 ```python 
-git clone https://github.com/YourUsername/face-recognition-attendance-system.git
+git clone https://github.com/Mohnish4246/face-recognition-attendance-system.git
 ```
+```text
 cd face-recognition-attendance-system
-
+```
 # Create Virtual environment
 py -3.11 -m venv .venv
 
