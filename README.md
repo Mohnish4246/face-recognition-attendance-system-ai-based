@@ -62,19 +62,19 @@ pip install "dlib file's path which is in project folder"
 ```python
 pip install -r requirements.txt
 ```
-# Step 1 — Encode Faces
+### Step 1 — Encode Faces
 ```python
 python encode_faces.py
 ```
-# Step 2 — Run Attendance System
+### Step 2 — Run Attendance System
 ```python
 python face_recognition_module.py
 ```
-# Step 3 — Generate Attendance PDF
+### Step 3 — Generate Attendance PDF
 ```python
 python pdf_report.py
 ```
-# Run Streamlit App
+### Run Streamlit App
 ```python
 streamlit run main.py
 ```
@@ -84,7 +84,7 @@ streamlit run main.py
 Python	                        Base language
 dlib	                          Face embeddings
 face_recognition	              Face matching
-OpenCV	                        Webcam & image processing
+OpenCV	                          Webcam & image processing
 SQLite	                        Attendance database
 FPDF	                          Generating PDF reports
 Streamlit	                      UI and dashboard
