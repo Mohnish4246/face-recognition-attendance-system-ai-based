@@ -18,6 +18,12 @@ Built using Python, dlib, face_recognition, OpenCV, Streamlit, and SQLite.
 face_recognition_attendance_system/
 │── data/
 │       ├── faces/                # Face images folder (one folder per person)
+|       ├        ├── John/        # Each folder name = person’s name.
+|       ├        │    ├── john1.jpg
+|       ├        │    ├── john2.jpg
+|       ├        ├── Priya/
+|       ├        │    ├── priya1.jpg
+|       ├        │    └── priya2.jpg
 │       ├── encodings.pickle      # Stored face encodings
 │       ├── attendance.db         # SQLite database
 │       └── attendance_report.pdf # Auto-generated PDF reports
@@ -35,7 +41,9 @@ face_recognition_attendance_system/
 ```
 # Installation Guide
 ## Clone the Repository
+```python 
 git clone https://github.com/YourUsername/face-recognition-attendance-system.git
+```
 cd face-recognition-attendance-system
 
 # Create Virtual environment
@@ -48,17 +56,6 @@ py -3.11 -m venv .venv
 pip install "dlib file's path whic is in project folder"
 
 pip install -r requirements.txt
-
-# Prepare Training Images
-Place images like this :
-#### data/faces/
-####         ├── John/
-####         │    ├── john1.jpg
-####         │    ├── john2.jpg
-####         ├── Priya/
-####         │    ├── priya1.jpg
-####         │    └── priya2.jpg
-Each folder name = person’s name.
 
 # Step 1 — Encode Faces
 python encode_faces.py
