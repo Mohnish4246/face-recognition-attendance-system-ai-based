@@ -3,7 +3,7 @@ AI based Face Recognition Attendance System is used for attendance of not a sing
 A simple and efficient AI-powered Attendance System that uses Face Recognition to mark attendance in real time.
 Built using Python, dlib, face_recognition, OpenCV, Streamlit, and SQLite.
 
-# Features
+## Features
 #### Register faces and encode them using encode_faces.py 
 #### Real-time face detection & recognition using webcam
 #### Auto-marks attendance (only once per day per person)
@@ -13,7 +13,7 @@ Built using Python, dlib, face_recognition, OpenCV, Streamlit, and SQLite.
 #### Clean folder structure for easy understanding
 #### Lightweight, efficient, and beginner-friendly project
 
-# Project Structure
+## Project Structure
 ```bash
 face_recognition_attendance_system/
 │── data/
@@ -39,23 +39,23 @@ face_recognition_attendance_system/
 │── .gitignore                # Excludes virtual environment + heavy files
 │── README.md                 # Project documentation
 ```
-# Installation Guide
-## Clone the Repository
+## Installation Guide
+### Clone the Repository
 ```python 
 git clone https://github.com/Mohnish4246/face-recognition-attendance-system.git
 ```
 ```python
 cd face-recognition-attendance-system
 ```
-# Create Virtual environment
+### Create Virtual environment
 ```python
 py -3.11 -m venv .venv
 ```
-# Windows
+### Windows
 ```python
 .venv\Scripts\activate
 ```
-# Install Dependencies
+### Install Dependencies
 ```python
 pip install "dlib file's path which is in project folder"
 ```
@@ -78,21 +78,21 @@ python pdf_report.py
 ```python
 streamlit run main.py
 ```
-# Technologies Used
-# Tool	                        Purpose
+### Technologies Used
+#### Tool	                     #### Purpose
 ```text
-Python	                        Base language
+Python	                          Base language
 dlib	                          Face embeddings
 face_recognition	              Face matching
 OpenCV	                          Webcam & image processing
-SQLite	                        Attendance database
+SQLite	                          Attendance database
 FPDF	                          Generating PDF reports
 Streamlit	                      UI and dashboard
 ```
-# Contributing
+## Contributing
 Contributions and improvements are welcome!
 Feel free to open issues or submit pull requests.
 
-# Licsense
+## Licsense
 This project is licensed under the MIT License — you can use, modify, and distribute it freely with attribution.
 
