@@ -80,7 +80,7 @@ python pdf_report.py
 streamlit run main.py
 ```
 ### Technologies Used
-#### Tool	                     #### Purpose
+#### Tools and their Purpose
 ```text
 Python	                          Base language
 dlib	                          Face embeddings
