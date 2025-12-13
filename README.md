@@ -14,24 +14,25 @@ Built using Python, dlib, face_recognition, OpenCV, Streamlit, and SQLite.
 #### Lightweight, efficient, and beginner-friendly project
 
 # Project Structure
-#### face_recognition_attendance_system/
-#### │── data/
-#### │       ├── faces/                # Face images folder (one folder per person)
-#### │       ├── encodings.pickle      # Stored face encodings
-#### │       ├── attendance.db         # SQLite database
-#### │       └── attendance_report.pdf # Auto-generated PDF reports
-#### │
-#### │── encode_faces.py           # Generates encodings from face images
-#### │── face_recognition_module.py # Real-time recognition + logging
-#### │── pdf_report.py             # Generates stylish PDF report
-#### │── db.py                      # Database helper functions
-#### │── email_utils.py (optional) # OTP/email alerts
-#### │── utils.py                  # Helper functions
-#### │── main.py                   # Streamlit UI
-#### │── requirements.txt          # All project dependencies
-#### │── .gitignore                # Excludes virtual environment + heavy files
-#### │── README.md                 # Project documentation
-
+```bash
+face_recognition_attendance_system/
+│── data/
+│       ├── faces/                # Face images folder (one folder per person)
+│       ├── encodings.pickle      # Stored face encodings
+│       ├── attendance.db         # SQLite database
+│       └── attendance_report.pdf # Auto-generated PDF reports
+│
+│── encode_faces.py           # Generates encodings from face images
+│── face_recognition_module.py # Real-time recognition + logging
+│── pdf_report.py             # Generates stylish PDF report
+│── db.py                      # Database helper functions
+│── email_utils.py (optional) # OTP/email alerts
+│── utils.py                  # Helper functions
+│── main.py                   # Streamlit UI
+│── requirements.txt          # All project dependencies
+│── .gitignore                # Excludes virtual environment + heavy files
+│── README.md                 # Project documentation
+```
 # Installation Guide
 ## Clone the Repository
 git clone https://github.com/YourUsername/face-recognition-attendance-system.git
