@@ -44,42 +44,51 @@ face_recognition_attendance_system/
 ```python 
 git clone https://github.com/Mohnish4246/face-recognition-attendance-system.git
 ```
-```text
+```python
 cd face-recognition-attendance-system
 ```
 # Create Virtual environment
+```python
 py -3.11 -m venv .venv
-
+```
 # Windows
+```python
 .venv\Scripts\activate
-
+```
 # Install Dependencies
-pip install "dlib file's path whic is in project folder"
-
+```python
+pip install "dlib file's path which is in project folder"
+```
+```python
 pip install -r requirements.txt
-
+```
 # Step 1 — Encode Faces
+```python
 python encode_faces.py
-
+```
 # Step 2 — Run Attendance System
+```python
 python face_recognition_module.py
-
+```
 # Step 3 — Generate Attendance PDF
+```python
 python pdf_report.py
-
+```
 # Run Streamlit App
+```python
 streamlit run main.py
-
+```
 # Technologies Used
-# Tool	              Purpose
-#### Python	              Base language
-#### dlib	              Face embeddings
-#### face_recognition	  Face matching
-#### OpenCV	              Webcam & image processing
-#### SQLite	              Attendance database
-#### FPDF	              Generating PDF reports
-#### Streamlit	          UI and dashboard
-
+# Tool	                        Purpose
+```text
+Python	                        Base language
+dlib	                          Face embeddings
+face_recognition	              Face matching
+OpenCV	                        Webcam & image processing
+SQLite	                        Attendance database
+FPDF	                          Generating PDF reports
+Streamlit	                      UI and dashboard
+```
 # Contributing
 Contributions and improvements are welcome!
 Feel free to open issues or submit pull requests.
