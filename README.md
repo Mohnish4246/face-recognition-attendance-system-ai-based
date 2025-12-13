@@ -4,7 +4,7 @@ A simple and efficient AI-powered Attendance System that uses Face Recognition t
 Built using Python, dlib, face_recognition, OpenCV, Streamlit, and SQLite.
 
 # Features
-Register faces and encode them using encode_faces.py
+Register faces and encode them using encode_faces.py /n
 Real-time face detection & recognition using webcam
 Auto-marks attendance (only once per day per person)
 Stores attendance in SQLite database
