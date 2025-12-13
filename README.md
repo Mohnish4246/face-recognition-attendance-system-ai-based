@@ -48,6 +48,7 @@ git clone https://github.com/Mohnish4246/face-recognition-attendance-system.git
 cd face-recognition-attendance-system
 ```
 ### Create Virtual environment
+#### But Before creating Virtual environment, you have to install Python's version 3.11, because this project support only python3.11
 ```python
 py -3.11 -m venv .venv
 ```
