@@ -16,10 +16,10 @@ Built using Python, dlib, face_recognition, OpenCV, Streamlit, and SQLite.
 # Project Structure
 #### face_recognition_attendance_system/
 #### │── data/
-#### │   ├── faces/                # Face images folder (one folder per person)
-#### │   ├── encodings.pickle      # Stored face encodings
-#### │   ├── attendance.db         # SQLite database
-#### │   └── attendance_report.pdf # Auto-generated PDF reports
+#### │       ├── faces/                # Face images folder (one folder per person)
+#### │       ├── encodings.pickle      # Stored face encodings
+#### │       ├── attendance.db         # SQLite database
+#### │       └── attendance_report.pdf # Auto-generated PDF reports
 #### │
 #### │── encode_faces.py           # Generates encodings from face images
 #### │── face_recognition_module.py # Real-time recognition + logging
@@ -50,13 +50,13 @@ pip install -r requirements.txt
 
 # Prepare Training Images
 Place images like this :
-data/faces/
-    ├── John/
-    │    ├── john1.jpg
-    │    ├── john2.jpg
-    ├── Priya/
-    │    ├── priya1.jpg
-    │    └── priya2.jpg
+#### data/faces/
+####         ├── John/
+####         │    ├── john1.jpg
+####         │    ├── john2.jpg
+####         ├── Priya/
+####         │    ├── priya1.jpg
+####         │    └── priya2.jpg
 Each folder name = person’s name.
 
 # Step 1 — Encode Faces
@@ -73,13 +73,13 @@ streamlit run main.py
 
 # Technologies Used
 # Tool	              Purpose
-Python	              Base language
-dlib	              Face embeddings
-face_recognition	  Face matching
-OpenCV	              Webcam & image processing
-SQLite	              Attendance database
-FPDF	              Generating PDF reports
-Streamlit	          UI and dashboard
+#### Python	              Base language
+#### dlib	              Face embeddings
+#### face_recognition	  Face matching
+#### OpenCV	              Webcam & image processing
+#### SQLite	              Attendance database
+#### FPDF	              Generating PDF reports
+#### Streamlit	          UI and dashboard
 
 # Contributing
 Contributions and improvements are welcome!
